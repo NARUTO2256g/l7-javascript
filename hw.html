@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Scope using let variable</title>
+</head>
+
+<body>
+    <h1>Scope using let variable</h1>
+
+    <script>
+        // for loop using let, printing 0 to 10
+        for (let i = 0; i <= 10; i++) {
+            document.write("Number: " + i + "<br>");
+        }
+
+        // trying to use i outside the loop will cause an error,
+        // because let is block-scoped and i exists only inside the for block
+        // document.write("Outside loop i = " + i); // Uncommenting this gives ReferenceError
+    </script>
+</body>
+
+</html>
